@@ -78,6 +78,11 @@
 > - it is kind of like enum. you store value 'A' as status-active which WS-STATUS can take as a value. 
 > - you use set status to set one particular value, and you can also easily use conditional stmt. 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=18&selection=47,0,48,36&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.18]]
+> > Always expand copybooks before reasoning about a program. A missing copybook is the most common first compile error.
+> 
+> #kim 
+
 
 
 
