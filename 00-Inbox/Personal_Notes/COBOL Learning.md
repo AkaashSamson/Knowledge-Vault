@@ -145,6 +145,37 @@
 > - how does this display feature help in that?
 > #doubt #bbxn 
 
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=22&selection=28,0,28,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.22]]
+> > Check yourself
+> 
+> my answers:
+> 1. C changes
+> 2. 000.00
+> 3. 3
+
+
+## Module 7
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=23&selection=18,0,31,9&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.23]]
+> > Alphanumeric comparisons pad the shorter value with spaces, so 'ABC' equals 'ABC ' . Python's "ABC" == "ABC " is false.
+> 
+> #kim 
+
+> [!PDF|red] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=23&selection=46,0,57,73&color=red|COBOL Fundamentals for Legacy Modernization Engineers 2, p.23]]
+> > CONTINUE is a do-nothing statement (Python pass ). NEXT SENTENCE jumps past the next period, which can skip far more than it seems; treat it as a warning sign
+> 
+> #todo - see it in action by running a sample code. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=24&selection=27,35,28,17&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.24]]
+> > There is no fall-through, but stacked WHENs share one action.
+> 
+> like when w or x both perform same action right, from the above example?
+> #doubt #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=24&selection=30,0,32,20&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.24]]
+> > EVALUATE TRUE is an if/elif chain.
+> 
+> #kim 
 
 
 
