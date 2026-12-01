@@ -83,11 +83,67 @@
 > 
 > #kim 
 
-
-
-
-
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=18&selection=59,0,61,34&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.18]]
+> > # 88-levels STATUS_CLOSED = {"C", "X"} if ws_status in STATUS_CLOSED: ...
 > 
+> #doubt - does this cover the example properly?
+
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=19&selection=14,0,14,13&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.19]]
+> > Check yoursel
+> 
+> my answers:
+> 1. 4 +3 = 7. so 10 x 7 = 70 bytes.
+> 2. yes
+> 3. 'C'
+
+
+
+## Module 6
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=20&selection=64,0,67,18&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.20]]
+> > Numeric → alphanumeric The digits as text, without the sign; allowed only for integer values
+> 
+> digits as text allowed only for integer, not the other numeric types. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=20&selection=0,0,1,55&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.20]]
+> > The last row matters most. Moving a group copies raw bytes even if the children are numbers, so a mismatched layout corrupts data silently.
+> 
+> #kim 
+
+> [!PDF|red] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=20&selection=12,0,12,42&color=red|COBOL Fundamentals for Legacy Modernization Engineers 2, p.20]]
+> > MOVE CORRESPONDING INPUT-REC TO OUTPUT-REC
+> 
+> #todo - try to run this code and see for yourself. 
+
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=20&selection=47,0,52,63&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.20]]
+> > Compare MOVE SPACES TO WS-REC , which fills the whole group with spaces, numeric children included. Those numeric fields then hold invalid data.
+> 
+> #kim 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=21&selection=99,0,109,9&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.21]]
+> > DIVIDE A INTO B B = B ÷ A b /= a DIVIDE A BY B GIVING C C = A ÷ B c = a / b
+> 
+> - both INTO and BY are allowed for division?
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=21&selection=38,0,41,42&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.21]]
+> > ON SIZE ERROR ... NOT ON SIZE ERROR ... : act on overflow or divide by zero. On a size error the target keeps its old value.
+> 
+> - how it assists in divide by zero error?
+> #doubt 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=21&selection=51,0,52,13&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.21]]
+> > Intermediate results in COBOL keep extra decimal places, and the final result is truncated to the receiv
+> 
+> #kim 
+
+> [!PDF|red] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=22&selection=14,62,15,47&color=red|COBOL Fundamentals for Legacy Modernization Engineers 2, p.22]]
+> >  and it is often the easiest trace to compare in an equivalence test
+> 
+> - what is an equivalence test?
+> - how does this display feature help in that?
+> #doubt #bbxn 
 
 
 
