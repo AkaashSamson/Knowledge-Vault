@@ -184,5 +184,63 @@
 > #kim 
 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=26&selection=72,0,73,3&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.26]]
+> > Returns to the caller; in a main program it ends the run
+> 
+> #kim - in main program GO BACK ends the run. 
+> #doubt - in this case what is a main program though, since there is no specific keyword like main function in C. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=26&selection=28,0,29,18&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.26]]
+> > Subprograms use GOBACK. A STOP RUN in a called module ends the whole job, a frequent surprise.
+> 
+> #kim 
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=26&selection=35,0,40,82&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.26]]
+> > PERFORM THRU , fallthrough and GO TO have no clean equivalent. Frameworks handle them with a paragraph dispatcher or by restructuring the flow. When you build a control-flow diagram, mark every GO TO and THRU range: those are where generated logic most often goes wrong.
+> 
+> #kim 
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=26&selection=42,0,42,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.26]]
+> > Check yourself
+> 
+> my answers:
+> 1. 0 times
+> 2. if a == 1 or a == 2:  
+> 	1. answer given:if a in (1,2):  ref:  [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=59&selection=6,62,11,1&color=important|p.59]] 
+> 3. caller also ends, the whole job ends. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=27&selection=27,8,27,17&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.27]]
+> > code[0:3]
+> 
+> - COBOL includes start and end, like here it is (1:3) whereas python doesn't include the last index. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=27&selection=33,20,34,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.27]]
+> > (3:2) 
+> 
+> - in COBOL it is not start and end index, it is start and length. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=27&selection=73,0,79,22&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.27]]
+> > DELIMITED BY SPACE takes characters up to the first space. DELIMITED BY SIZE takes the whole field.
 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=27&selection=81,0,86,52&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.27]]
+> > STRING does not clear the target first. Unused positions keep their old contents, which is why the target is set to SPACES beforehand.
+> 
+> #kim 
+
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=28&selection=48,0,48,31&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.28]]
+> > INSPECT: count, replace, conver
+> 
+> - basically string related operations.
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=29&selection=2,0,2,77&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.29]]
+> > Built-in (intrinsic) functions were added in 1989 as an amendment to COBOL-85
+> 
+> - older programs may or may not be using this.
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=29&selection=62,0,63,1&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.29]]
+> > FILLER 
+> 
+> #doubt - what is a FILLER
+> 
