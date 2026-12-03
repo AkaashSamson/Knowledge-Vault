@@ -178,6 +178,11 @@
 > #kim 
 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=25&selection=34,0,43,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.25]]
+> > Paragraphs are labels, not functions. If nothing stops it, execution runs off the end of one paragraph into the next. That is why the main paragraph always ends with STOP RUN or GOBACK .
+> 
+> #kim 
+
 
 
 
