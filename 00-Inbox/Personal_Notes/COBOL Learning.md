@@ -243,4 +243,22 @@
 > > FILLER 
 > 
 > #doubt - what is a FILLER
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=29&selection=98,0,100,16&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.29]]
+> > AT END MOVE 0 TO WS-PCT
 > 
+> #doubt - why do this?
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=29&selection=112,0,123,50&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.29]]
+> > SEARCH ALL is a binary search. It needs ASCENDING or DESCENDING KEY , the table must really be sorted on that key, and it needs no SET:
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=30&selection=27,0,27,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.30]]
+> > Check yourself
+> 
+> my answers:
+> 1. WOR
+> 2. whatever content already existed. 
+> 3. it's a binary search
+
+
+
