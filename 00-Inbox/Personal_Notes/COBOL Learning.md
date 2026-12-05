@@ -306,6 +306,9 @@
 > [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=32&selection=19,0,31,12&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.32]]
 > > WRITE record writes the FD record name, not the file name. WRITE rec FROM wsline moves first.
 > 
-> - there is no clear establishment of like what is record here? WRITE where 
+> - there is no clear establishment of like what is record here? WRITE writes where?display or file? 
+> - ws-line part, moves first means what?
+
+
 
 
