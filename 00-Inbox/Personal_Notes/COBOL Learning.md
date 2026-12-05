@@ -332,12 +332,36 @@
 > [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=34&selection=41,0,46,9&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.34]]
 > > READ CUST-FILE AT END SET END-OF-FILE TO TRUE NOT AT END ADD 1 TO WS-READ-COUNT END-READ.
 > 
-> - what is this code snippet doing? it's only counting the line if not end of file. but not doing anything with the line that's being read.
-> - 
+> - what is this code snippet doing? it's only counting the line if not end of file. but not doing anything with the line that's being read. #doubt 
+> 	- so this line pushes the flow of control Read that's how the loop keeps on going. [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=34&selection=59,0,59,18&color=note|p.34]]
+
+
+  > [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=34&selection=48,0,48,12&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.34]]
+> > IF CR-ACTIVE
+> 
+> - how would the CR become Active if the status is not even set to active anywhere. #doubt 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=35&selection=40,0,40,59&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.35]]
+> > To build input records you must know the exact byte layout:
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=36&selection=23,3,24,53&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.36]]
+> > The runtime must return the same FILE STATUS codes, because program logic branches on them.
+> 
+> #kim 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=35&selection=82,1,82,17&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.35]]
+> > f status == "A":
+> 
+> again where is the status defined. is it like this here is only a snippet and not full code. #doubt 
 > 
 
-> 
 
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=36&selection=28,0,28,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.36]]
+> > Check yourself
+> 
+> 1. Record
+> 2. 39?
+> 3. 
 
 
 
