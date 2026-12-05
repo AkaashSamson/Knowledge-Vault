@@ -266,3 +266,46 @@
 #doubt - were the columns 72 -80 used for any specific reason in prudentia? or are we planning to use it in any way?
 
 - Note: the integer limit for classic COBOL is 18 digits, and GNU COBOL is 31 or 38 digits. 
+
+#### Module 9
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=30&selection=74,18,75,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.30]]
+> > ile is described in three places: SELECT, FD and the PROCEDURE DIVISION verbs
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=31&selection=4,0,9,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.31]]
+> > ASSIGN TO CUSTIN names a DD name.
+> 
+> - what is a DD name? #doubt 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=31&selection=9,1,10,27&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.31]]
+> >  The JCL that runs the program maps it to a real dataset. 
+> 
+> - what is a JCL? a compiler? #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=31&selection=10,28,14,1&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.31]]
+> > n GnuCOBOL you can assign a file path directly, or set an environment variable such as DD_CUSTIN=data/custin.dat
+> 
+> - where do you specify this? and is this GnuCOBOL only feature or available in mainframe COBOL as well? #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=31&selection=107,0,108,9&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.31]]
+> > Mainframe equivalen
+> 
+> - what does mainfram equivalent mean? mainframe term or technology to explain the general words used in Organization column? #doubt 
+> - what is QSAM and VSAM (full form) how much in depth I need to know these?
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=31&selection=50,25,55,21&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.31]]
+> > . Multiple 01 levels under one FD share the same buffer, an implicit REDEFINES
+> 
+> - REDEFINE gives multiple names to the same data entity. here if multiple lines get same name, then we cant perform line specific operation right? isn't that a problem? but that's not what's happening right
+> - the word buffer used here signifies, multiple line names refer to the same buffer? what is a buffer though? #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=32&selection=11,0,17,37&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.32]]
+> > READ file KEY IS ... with INVALID KEY does a keyed read on an indexed file.
+> 
+> how can it do a keyed read with an invalid key, shouldn't there be some error? #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=32&selection=19,0,31,12&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.32]]
+> > WRITE record writes the FD record name, not the file name. WRITE rec FROM wsline moves first.
+> 
+> - there is no clear establishment of like what is record here? WRITE where 
+
+
