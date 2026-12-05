@@ -309,6 +309,11 @@
 > - there is no clear establishment of like what is record here? WRITE writes where?display or file? 
 > - ws-line part, moves first means what?
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=32&selection=48,0,48,82&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.32]]
+> > The two-character status field is set after every file operation. Always check it.
+> 
+> #kim 
+
 
 
 
