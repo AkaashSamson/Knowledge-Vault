@@ -261,4 +261,8 @@
 > 3. it's a binary search
 
 
+#doubt - what is the relation between statement and sentence in COBOL. 
 
+#doubt - were the columns 72 -80 used for any specific reason in prudentia? or are we planning to use it in any way?
+
+- Note: the integer limit for classic COBOL is 18 digits, and GNU COBOL is 31 or 38 digits. 
