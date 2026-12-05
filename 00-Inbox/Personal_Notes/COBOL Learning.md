@@ -361,7 +361,19 @@
 > 
 > 1. Record
 > 2. 39?
-> 3. 
+> 3. because in the main para we are calling Read before 3000-Process
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=36&selection=74,60,79,66&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.36]]
+> > a CALL passes the address of the caller's data by default, so the called program can change it.
+> 
+> #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=37&selection=38,0,54,48&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.37]]
+> > LINKAGE SECTION. 01 LS-INCOME PIC 9(7)V99. 01 LS-TAX PIC 9(7)V99. 01 LS-RC PIC 9(2). PROCEDURE DIVISION USING LS-INCOME LS-TAX LS-RC.
+> 
+> linkage section is like defining the params of a function then? #doubt 
+
+
 
 
 
