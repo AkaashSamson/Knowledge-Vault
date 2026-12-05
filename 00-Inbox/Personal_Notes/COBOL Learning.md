@@ -319,6 +319,25 @@
 > 
 > what is this CUST status and RPT staus?
 > #doubt 
+> - CUST and RPT are just the names given to the FILE STATUS. which is a preconfigured variable that stores the file status after opening
+> 	- but when does opening happen, it happens right at the start of application running or only when procedure division writes some code on it??
+> 	  
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=33&selection=27,0,28,1&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.33]]
+> > FD
+> 
+> - what does FD do? #doubt 
+> - is it file descriptions as it is in Data division. 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=34&selection=41,0,46,9&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.34]]
+> > READ CUST-FILE AT END SET END-OF-FILE TO TRUE NOT AT END ADD 1 TO WS-READ-COUNT END-READ.
+> 
+> - what is this code snippet doing? it's only counting the line if not end of file. but not doing anything with the line that's being read.
+> - 
+> 
+
+> 
+
 
 
 
