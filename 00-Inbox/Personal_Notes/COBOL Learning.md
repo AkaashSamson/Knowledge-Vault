@@ -314,6 +314,14 @@
 > 
 > #kim 
 
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=33&selection=19,15,19,30&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.33]]
+> > WS-CUST-STATUS.
+> 
+> what is this CUST status and RPT staus?
+> #doubt 
+
+
+
 
 
 
