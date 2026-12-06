@@ -477,10 +477,20 @@
 > 2. the null value gets stored?
 > 3. when we OPEN the sub prgram where it's located..
 
+#### Questions?
+###### what does a FETCH do exactly?
+- does it keeping fetching the next record/row?
 
+###### what is a Db2?
+- is it like some database engine? like how we have mysql? 
+- Yes. **IBM Db2** is relational database engine (RDBMS), same category as MySQL or PostgreSQL.
+- Store data in tables, query with SQL, support `COMMIT`/`ROLLBACK` transactions.
+- **Db2 for z/OS** is standard SQL database engine on IBM mainframes that COBOL talk to via `EXEC SQL`.
+- Difference from MySQL: built by IBM for mainframe/enterprise workloads (z/OS, plus Linux/UNIX/Windows editions).
+Searched ibm.com for IBM Db2 relational database management system z/OS
 
+Sources:
+- **Online (IBM)**: [IBM Db2 for z/OS](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzgg5Sb4D2-rGR4RxDVdVGHBtEXTEBedAjF4ta35jWHyBUOcwEtsmbC-OpHf-hrJkwSuWbt65VQV52zT7TIhYT8Th1loms0fT9NAnQFHF4j-oZlWDV_Hfr8z1s-1P1E9txvV8soUVh-sidhOHdPNnHdmv8CbFkPHVRBKbLmQ==) — IBM's enterprise RDBMS for z/OS using SQL (tables, rows, indexes, transactions).
 
-
-
-
-
+###### what is a DBRMLIB DD?
+- is it some kind of storage location or file, or section in main memory? what is DD? have seen it elsewhere as well. 
