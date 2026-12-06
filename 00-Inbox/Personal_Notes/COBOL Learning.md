@@ -373,6 +373,110 @@
 > 
 > linkage section is like defining the params of a function then? #doubt 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=13,0,14,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> > Matching is by position, not name.
+> 
+> #kim 
+> - so even if name is different while calling, the position will be considered.
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=25,30,26,49&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> >  If the caller passes 8 bytes and the callee declares 10, the callee reads 2 bytes of whatever comes next. 
+> 
+> #kim 
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=28,0,31,37&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> > BY REFERENCE (the default) passes the address: changes are visible to the caller. Python analogy: passing a mutable lis
+> 
+> same as C
+
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=50,3,51,11&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> > Never STOP RUN in a subprogram.
+> 
+> - what makes a particular COBOL prgoram a sub program, what is the distinguishing attribute. #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=60,0,61,15&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> > after a CALL the caller can test it, and at the end of a job it becomes the step's condition code.
+> 
+> - caller tests what exactly?and why is the return code register value becoming some step's condition code?? #doubt 
+
+
+
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=38&selection=70,0,72,24&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.38]]
+> >  then append a region code. To find every possible target you must trace what is moved into the variable.
+> 
+> - what is a region code? 
+> - what do you mean by target in "find every possiblle target"  #doubt 
+
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=39&selection=3,24,4,55&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.39]]
+> > Without CANCEL, a called program keeps its WORKING-STORAGE values between calls, which programs sometimes rely on.
+> 
+> is working storage like working memory or RAM temporary memory used by any called program? #doubt 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=39&selection=41,0,41,83&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.39]]
+> > A called program usually becomes a class with a method that takes the linkage DTOs.
+> 
+> #kim 
+> - what exactly are Linkage DTOs? #doubt 
+
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=40&selection=0,0,0,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.40]]
+> > Check yourself
+> 
+> 1. WS-A
+> 2. the unchanged previous value, 
+> 3. it can end the Main prgrams'  execution, abruptly halting the process.
+
+#### Module 11
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=40&selection=37,0,37,56&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.40]]
+> > COBOL talks to a database (usually DB2 on the mainframe)
+> 
+> - db2 #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=40&selection=46,43,54,68&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.40]]
+> >  A precompiler runs first, replaces each EXEC SQL block with calls to the database runtime, and produces plain COBOL. 
+> 
+> #kim 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=40&selection=54,68,59,32&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.40]]
+> > On DB2 the SQL is also bound into a package on the database. 
+> 
+> - it just means that DB2 has some kind of SQL db engine?what does bound into a package refer to? #doubt 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=41&selection=0,0,9,1&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.41]]
+> > SQLCA (SQL Communication Area) holds the result of every statement, mainly SQLCODE and SQLSTATE.
+> 
+> #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=41&selection=11,0,24,4&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.41]]
+> > DCLCUST is a DCLGEN member: a generated copybook with the table's DECLARE TABLE and a matching COBOL record. Think of it as the table's schema in COBOL form
+> 
+> - it is table's schema in COBOL form 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=41&selection=26,47,30,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.41]]
+> > s. Inside SQL they are written with a colon: :WS-CUST-ID
+> 
+> #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=41&selection=52,1,53,40&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.41]]
+> >  which inserts an invisible GO TO after each statement that follows it in the source.
+> 
+> - invisible Go-TO #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=44&selection=2,0,2,77&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.44]]
+> > Each SQL statement becomes a method on a generated DB interface or repository
+> 
+> #kim 
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=44&selection=7,0,7,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.44]]
+> > Check yourself
+> 
+> 1. what does a FETCH even do?
+> 2. the null value gets stored?
+> 3. when we OPEN the sub prgram where it's located..
+
 
 
 
