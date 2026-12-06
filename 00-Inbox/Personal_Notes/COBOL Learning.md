@@ -562,3 +562,15 @@ Sources:
 > 
 > #kim 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=47&selection=0,0,0,50&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.47]]
+> > S0C7 is the most common abend you will hear about.
+> 
+> abend: unexpected failure of a piece of computer software. 
+
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=47&selection=66,28,67,5&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.47]]
+> > , write the byte map: field, start, length, type.
+> 
+> - byte map as in which byte holds which field and sub field?
+> - #doubt 
+
