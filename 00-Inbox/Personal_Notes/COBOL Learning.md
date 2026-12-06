@@ -556,3 +556,9 @@ Sources:
 > 
 > not clear. 
 > 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=46&selection=2,0,6,71&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.46]]
+> > Always fix the first error first. One missing period can produce dozens of follow-on errors.
+> 
+> #kim 
+
