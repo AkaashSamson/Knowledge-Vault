@@ -470,6 +470,15 @@
 > 
 > #kim 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=43&selection=43,55,44,57&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.43]]
+> >  The commit frequency changes what the database looks like after a failure, so note it.
+> 
+> #kim 
+
+#doubt - when we modernize which DB have we used so far? we didn't stick with DB2 right. so what was used?
+- postgresql or mysql or something else?
+
+
 > [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=44&selection=7,0,7,14&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.44]]
 > > Check yourself
 > 
@@ -483,6 +492,7 @@
 
 ###### what is a Db2?
 - is it like some database engine? like how we have mysql? 
+
 - Yes. **IBM Db2** is relational database engine (RDBMS), same category as MySQL or PostgreSQL.
 - Store data in tables, query with SQL, support `COMMIT`/`ROLLBACK` transactions.
 - **Db2 for z/OS** is standard SQL database engine on IBM mainframes that COBOL talk to via `EXEC SQL`.
@@ -494,3 +504,50 @@ Sources:
 
 ###### what is a DBRMLIB DD?
 - is it some kind of storage location or file, or section in main memory? what is DD? have seen it elsewhere as well. 
+
+- **`DD` (Data Definition)**: JCL statement, not main memory. Map logical program/compiler name (`ddname`) to physical z/OS data set (disk file) or output stream (`SYSOUT=*`).
+- **`DBRMLIB DD`**: Disk data set mapping, not RAM. Tell COBOL compiler / Db2 coprocessor which partitioned data set on disk receive generated **DBRM** (SQL statements + host-variable metadata) for Db2 `bind`.
+- **Exact Code & Proof**:
+  ```jcl
+  //DBRMLIB  DD  DSN=PAYROLL.MONTHLY.DBRMLIB.DATA(MAINFILE),DISP=SHR
+  //STEPLIB  DD  DSN=DSN910.SDSNLOAD,DISP=SHR
+  ```
+  - `DSN=PAYROLL.MONTHLY.DBRMLIB.DATA(MAINFILE)` name a disk data set and member `(MAINFILE)`, proving `DBRMLIB` is file on disk, not memory.
+  - `//DBRMLIB DD` and `//STEPLIB DD` (plus `//CUSTIN DD` on p. 45) use same `//<name> DD <target>` syntax, proving `DD` is general JCL file-mapping keyword.
+
+Sources:
+
+> [!PDF|important] [[Enterprise COBOL for z_OS_ Enterprise COBOL for z_OS 6.5 Programming Guide.pdf#page=330|Enterprise COBOL for z/OS 6.5 Programming Guide, p.330 (doc p.296)]]
+> > The database request module (DBRM) is the data set defined in DBRMLIB.
+
+> [!PDF|important] [[Enterprise COBOL for z_OS_ Enterprise COBOL for z_OS 6.5 Programming Guide.pdf#page=584|Enterprise COBOL for z/OS 6.5 Programming Guide, p.584 (doc p.550)]]
+> > //DBRMLIB  DD  DSN=PAYROLL.MONTHLY.DBRMLIB.DATA(MAINFILE),DISP=SHR
+
+> [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > On z/OS the same steps run as a JCL job: compile (IGYCRCTL), link-edit, then an execution step whose DD statements connect the program's file names to datasets.
+
+
+### Module 12
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45&selection=38,0,39,1&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > Copybooks in another folder
+> 
+> - what is a copybook exactly? #doubt 
+> - basically it imports data that can be used by a COBOL program and multiple COBOL programs can share this data.
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45&selection=50,0,53,31&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > Static: link caller and callee into one executable cobc -x MAINPGM.cbl CALCTAX.cbl
+> 
+> #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45&selection=0,0,5,53&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > Use -debug while learning. Without it, a bad subscript or non-numeric data often runs on silently and gives wrong answers instead of an error.
+> 
+> #kim 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45&selection=9,0,9,39&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > On z/OS the same steps run as a JCL job
+> 
+> - what is z/OS and JCL?
+> 	- z/OS is an old OS built by IBM before Linux and other popular OS cam einto picture. and it is still used in many mainframe systems.
+> 	- Job command language
+> 	
