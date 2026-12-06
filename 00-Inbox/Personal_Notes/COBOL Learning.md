@@ -549,5 +549,10 @@ Sources:
 > 
 > - what is z/OS and JCL?
 > 	- z/OS is an old OS built by IBM before Linux and other popular OS cam einto picture. and it is still used in many mainframe systems.
-> 	- Job command language
-> 	
+> 	- Job control language is a scripting/command language like shell/bash script with some differences. 
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=45&selection=18,0,23,11&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.45]]
+> > //CUSTIN DD DSN=PROD.CUSTOMER.MASTER,DISP=SHR //RPTOUT DD SYSOUT=*
+> 
+> not clear. 
+> 
