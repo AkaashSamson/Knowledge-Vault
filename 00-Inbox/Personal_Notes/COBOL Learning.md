@@ -65,7 +65,16 @@
 > 
 > #kim 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=13&selection=19,0,27,30&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.13]]
+> > COMP and COMP-5 differ in one detail. COMP is limited to the PIC digits, so PIC 9(4) COMP stops at 9,999. COMP-5 can use the full binary range, so the same field holds up to 65,535. (On IBM compilers the TRUNC option can change the COMP behavior, so check which setting a project uses.)
+> 
+> #kim 
+> - advantage of COMP is basically using lesser memory to store higher numbers.
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=15&selection=16,0,16,1&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.15]]
+> > C
+> 
+> 
 
 > [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=12&selection=22,33,36,20&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.12]]
 > >  In an input file, -123 in a PIC S9(3) field is not the text -123 . It is three bytes with the sign encoded in the last one. You will meet this when preparing test data.
