@@ -33,11 +33,24 @@
 > 
 > #kim 
 
+### Module 4
+
 > [!PDF|red] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=11&selection=95,49,96,72&color=red|COBOL Fundamentals for Legacy Modernization Engineers 2, p.11]]
 > > floating-point COMP-1 and COMP-2 exist but are rare), and how they are stored (display, binary or packed)
 > 
 > - what is comp-1 and stuff?
 > - what is exactly diff storage types like display and binary or packed?
+
+> [!PDF|important] [[Enterprise COBOL for z_OS_ Enterprise COBOL for z_OS 6.5 Programming Guide.pdf#page=83|Enterprise COBOL for z/OS 6.5 Programming Guide, p.83 (doc p.49)]]
+> > You can code up to 18 digits in the PICTURE clause when you compile using the default compiler option ARITH(COMPAT) (referred to as compatibility mode). When you compile using ARITH(EXTEND) (referred to as extended mode), you can code up to 31 digits in the PICTURE clause.
+> 
+> - we see here 9(5) 9(7) and stuff. is there any limit to it ? can I put 9(100) as a value?? #doubt 
+> 	- cobol has 9(18) limit for the standard compiler and 9(31) is the limit for compiler with extend mode. 
+> - #kim 
+
+###### since 18 is the limit, so does something like this work: 9(18)V9999..? what is the limit on 9's after V, is it like they all should add up to 18?
+
+
 
 > [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=12&selection=22,33,36,20&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.12]]
 > >  In an input file, -123 in a PIC S9(3) field is not the text -123 . It is three bytes with the sign encoded in the last one. You will meet this when preparing test data.
