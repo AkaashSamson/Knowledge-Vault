@@ -21,6 +21,12 @@
 > 
 > - for alphanumeric/string: the letters to the right are removed. where as for numeric values it's removed from the left. 
 
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=10&selection=63,0,74,11&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.10]]
+> > Alphanumeric receivers are filled left to right. Short values are padded with spaces on the right; long values are cut off on the right. Numeric receivers are aligned on the decimal point. Short values are padded with zeros on the left; extra digits are cut off on the left, silently.
+> 
+> #kim 
+> - alphanumeric:  cut off on the right.
+> - numeric: cut off on the left. 
 
 > [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=11&selection=0,0,1,44&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.11]]
 > > That silent left truncation is how COBOL programs lose high-order digits, and a modernized version must do exactly the same.
