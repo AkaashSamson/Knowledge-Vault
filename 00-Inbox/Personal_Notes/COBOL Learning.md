@@ -140,7 +140,6 @@
 > 
 > #doubt - does this cover the example properly?
 
-
 > [!PDF|important] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=19&selection=14,0,14,13&color=important|COBOL Fundamentals for Legacy Modernization Engineers 2, p.19]]
 > > Check yoursel
 > 
