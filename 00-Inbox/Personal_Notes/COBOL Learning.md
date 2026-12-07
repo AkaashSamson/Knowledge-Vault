@@ -1,3 +1,12 @@
+### Module 3
+
+> [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=9&selection=80,0,83,32&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.9]]
+> >  77 is a standalone elementary item,
+> 
+> - what difference is there between level 77 and 01?
+> 	- is that 77 can only contain elementary item whereas 01 also permits group item? #doubt 
+
+
 > [!PDF|yellow] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=10&selection=55,23,57,14&color=yellow|COBOL Fundamentals for Legacy Modernization Engineers 2, p.10]]
 > > GnuCOBOL fills such fields with spaces or zeros, which can hide a missing initialization that would fail on the mainframe.
 > 
