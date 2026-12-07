@@ -50,6 +50,21 @@
 
 ###### since 18 is the limit, so does something like this work: 9(18)V9999..? what is the limit on 9's after V, is it like they all should add up to 18?
 
+> [!PDF|important] [[Enterprise COBOL for z_OS_ Enterprise COBOL for z_OS 6.5 Programming Guide.pdf#page=83|Enterprise COBOL for z/OS 6.5 Programming Guide, p.83 (doc p.49)]]
+> > You can code up to 18 digits in the PICTURE clause when you compile using the default compiler option ARITH(COMPAT) (referred to as compatibility mode). When you compile using ARITH(EXTEND) (referred to as extended mode), you can code up to 31 digits in the PICTURE clause.
+> 
+> - 9(18)v9999 WON'T work as it adds upto 22 digits in total. 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=12&selection=48,0,48,73&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.12]]
+> > COMP: 1–4 digits = 2 bytes, 5–9 digits = 4 bytes, 10–18 digits = 8 bytes.
+> 
+> #kim 
+
+> [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=13&selection=0,0,5,11&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.13]]
+> > COMP-3: (number of digits + 1) ÷ 2, rounded up. PIC S9(7)V99 COMP-3 has 9 digits, so 5 bytes.
+> 
+> #kim 
+
 
 
 > [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=12&selection=22,33,36,20&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.12]]
