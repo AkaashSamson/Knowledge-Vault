@@ -149,7 +149,6 @@
 > 3. 'C'
 
 
-
 ## Module 6
 
 > [!PDF|note] [[COBOL Fundamentals for Legacy Modernization Engineers 2.pdf#page=20&selection=64,0,67,18&color=note|COBOL Fundamentals for Legacy Modernization Engineers 2, p.20]]
