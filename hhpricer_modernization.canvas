@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"734b626a72c73573","x":-400,"y":-30,"width":380,"height":430,"type":"text","text":"## Phase 2 Outputs\n\nhhpricer_app\\\n├── input\\                          Step 10 (copied in)\n│   ├── HHCAL200_ei.cbl\n│   ├── HHCAL213_ei.cbl\n│   ├── HHDRV213_ei.cbl\n│   ├── HHMGR213_ei.cbl\n│   └── HHOPN213_ei.cbl\n├── expanded\\                       Step 11\n│   └── <stem>_ei_expanded.cbl      (5 files)\n├── json\\                           Step 11\n│   └── <stem>_ei_cob_inspected_ast.json  (5 files, 0.9-4.7 MB)\n├── coverage_condition_map.json     Step 13\n└── call_graph_map.json             Step 14"},
+		{"id":"9b5f987de9d15d71","x":47,"y":-30,"width":250,"height":60,"type":"text","text":" H-HHA-VALID-TOB-CLAIM"}
+	],
+	"edges":[]
+}
